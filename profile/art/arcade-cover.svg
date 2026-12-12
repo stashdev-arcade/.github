@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 450">
+<!-- Original StashDev Arcade cabinet illustration -->
+<defs>
+ <pattern id="scan" width="8" height="7" patternUnits="userSpaceOnUse"><path d="M0 6.5h8" stroke="#152b27" opacity=".25"/></pattern>
+ <pattern id="speaker" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.55" fill="#5a8a79"/></pattern>
+</defs>
+<ellipse cx="326" cy="415" rx="226" ry="24" fill="#11241e"/>
+<g stroke="#a0c1a2" stroke-width="1.1" opacity=".25"><path d="M29 401h514m-493-17h511m-463-18h493m-343-17-43 85m119-87 9 82m64-81 59 87m-272-86-96 82"/></g>
+<g stroke="#132820" stroke-width="5" stroke-linejoin="round">
+ <path d="M349 36l91 14 37 100-17 48 36 43-36 176-119 20 15-101z" fill="#776891"/>
+ <path d="M426 69l32 83-18 51 32 42-35 154-58 11 11-164 10-48-3-90z" fill="#8d77ac"/>
+ <path d="M171 36h184l45 116-15 51 35 45-34 187H139l-33-187 32-46-14-54z" fill="#f4bc61"/>
+ <path d="M147 122h225l-12 77H160z" fill="#365d4c"/>
+ <path d="M145 64q4-11 16-11h186q10 0 13 11l17 54H128z" fill="#203c32"/>
+ <path d="M163 134h197l-8 51H172z" fill="url(#speaker)" stroke-width="1"/>
+ <path d="M153 149h215q12 0 13 10l-4 85q-1 14-14 14H155q-11 0-12-13l-5-85q0-11 15-11z" fill="#132d27"/>
+ <path d="M161 161h196q11 0 11 11l-4 59q-1 11-12 11H165q-11 0-11-11l-3-59q0-11 10-11z" fill="#84c0a5"/>
+ <path d="M161 161h196q11 0 11 11l-4 59q-1 11-12 11H165q-11 0-11-11l-3-59q0-11 10-11z" fill="url(#scan)" stroke="none"/>
+ <path d="M147 248h221l24 21-10 19H138l-14-20z" fill="#fdeb73"/>
+ <path d="M140 289h241l-20 118H159z" fill="#f4bc61"/>
+ <path d="M160 314h203l-14 75H172z" fill="#dd926a" stroke-width="2"/>
+ <path d="M153 290h17l19 116h-15z" fill="#e07968" stroke-width="1.5"/>
+ <path d="M333 290h30l-20 116h-24z" fill="#e07968" stroke-width="1.5"/>
+ <path d="M247 318h43v70h-43z" fill="#324f42"/>
+ <rect x="256" y="329" width="25" height="13" rx="2" fill="#fdeb73" stroke-width="2"/>
+ <path d="M258 335h21m-20 25h18" stroke="#172e27" stroke-width="2"/>
+ <path d="M150 398h231l-8 31H157z" fill="#243e33"/>
+</g>
+<g fill="#fdeb73" font-family="sans-serif" font-weight="900" text-anchor="middle">
+ <text x="257" y="95" font-size="29" letter-spacing="1.6">ARCADE</text>
+</g>
+<g fill="#172d25">
+ <path d="M210 184h12v-8h14v8h12v15h-9v8h-8v-8h-9v8h-8v-8h-4z"/>
+ <path d="M286 184h12v-8h14v8h12v15h-9v8h-8v-8h-9v8h-8v-8h-4z"/>
+ <path d="M227 220h64v8h-64z"/>
+</g>
+<g stroke="#283a31" stroke-width="2.7">
+ <ellipse cx="193" cy="271" rx="22" ry="6" fill="#99765a"/>
+ <path d="M193 270v-26" stroke-width="7"/>
+ <circle cx="193" cy="241" r="11" fill="#ec786b"/>
+ <ellipse cx="303" cy="270" rx="13" ry="5.5" fill="#eb8071"/>
+ <ellipse cx="335" cy="267" rx="13" ry="5.5" fill="#8cbda0"/>
+</g>
+<g stroke="#fdeb73" stroke-linecap="round">
+ <path d="M87 65v34m-17-17h34m416 17v28m-14-14h28M75 241v22m-11-11h22" stroke-width="3"/>
+ <path d="M498 64l11 11m0-11l-11 11m19 92 6 6m0-6-6 6" stroke-width="2"/>
+</g>
+<g fill="#e68272"><circle cx="110" cy="136" r="4"/><circle cx="504" cy="235" r="5"/><circle cx="62" cy="161" r="3"/><circle cx="545" cy="138" r="4"/></g>
+</svg>
