@@ -1,0 +1,12 @@
+{
+  "baseImage": "node:22-slim",
+  "setupCommands": [
+    "corepack enable",
+    "pnpm install --frozen-lockfile"
+  ],
+  "envAllowlist": [],
+  "networkAllowlist": [
+    "registry.npmjs.org"
+  ],
+  "timeoutSeconds": 900
+}
